@@ -22,11 +22,11 @@ const tourDates = [
   // ---------- UPCOMING ----------
   {
     date: "2027-03-06",
-    venue: "Heavy Metal Chili Cook Off Part 4",
-    city: "TBA",
-    address: "",
+    venue: "Blooze Bar",
+    city: "Phoenix, AZ",
+    address: "12014 N 32nd St",
     ticketUrl: "",
-    note: "Headlining, with Redrumed · Venue, price, and times TBA",
+    note: "Heavy Metal Chili Cook Off Part 4 · Headlining, with Redrumed · Price and times TBA",
     flyer: "",
   },
 
