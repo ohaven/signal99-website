@@ -21,6 +21,17 @@
 const tourDates = [
   // ---------- UPCOMING ----------
   {
+    date: "2027-03-06",
+    venue: "Heavy Metal Chili Cook Off Part 4",
+    city: "TBA",
+    address: "",
+    ticketUrl: "",
+    note: "Headlining, with Redrumed · Venue, price, and times TBA",
+    flyer: "",
+  },
+
+  // ---------- PAST ----------
+  {
     date: "2026-10-17",
     venue: "The Hive",
     city: "Durango, CO",
@@ -29,8 +40,6 @@ const tourDates = [
     note: "Headlining, with Green Lizard and Fables of the Fall · $10 · All ages · Doors 6:30pm",
     flyer: "/images/flyer-durango-2026.jpg",
   },
-
-  // ---------- PAST ----------
   { date: "2025-09-14", venue: "Locke Street Eats", city: "Farmington, NM", note: "with Fear Factory" },
   { date: "2025-09-13", venue: "Wowies", city: "Gallup, NM", note: "Indigenous Metal Fest, with Fear Factory" },
   { date: "2025-02-22", venue: "Taproom 120", city: "Gilbert, AZ", note: "Cornucopia 62" },
